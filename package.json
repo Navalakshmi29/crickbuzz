@@ -1,0 +1,39 @@
+{
+  "name": "crickpulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CrickPulse — Real-time cricket scoreboard, ball-by-ball commentary, predictions, live chat, and Gemini AI assistant.",
+  "workspaces": [
+    "shared",
+    "backend",
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "npm run build -w @crickpulse/shared && npm run build -w @crickpulse/backend && npm run build -w @crickpulse/frontend",
+    "build:shared": "npm run build -w @crickpulse/shared",
+    "build:backend": "npm run build -w @crickpulse/backend",
+    "build:frontend": "npm run build -w @crickpulse/frontend",
+    "dev:backend": "npm run dev -w @crickpulse/backend",
+    "dev:frontend": "npm run dev -w @crickpulse/frontend",
+    "test": "npm run test -w @crickpulse/backend && npm run test -w @crickpulse/frontend",
+    "test:backend": "npm run test -w @crickpulse/backend",
+    "test:frontend": "npm run test -w @crickpulse/frontend",
+    "typecheck": "npm run typecheck -w @crickpulse/shared && npm run typecheck -w @crickpulse/backend && npm run typecheck -w @crickpulse/frontend",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"**/*.{ts,tsx,js,mjs,json,css,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,mjs,json,css,md}\""
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "eslint": "^9.22.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.1"
+  }
+}
